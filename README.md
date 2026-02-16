@@ -35,10 +35,15 @@ The program automatically detects the tweet text column.
 ⚙️ How the Project Works
 
 1️⃣ Load the Twitter dataset using Pandas.
+
 2️⃣ Clean and standardize column names.
+
 3️⃣ Automatically identify the tweet text column.
+
 4️⃣ Initialize VADER Sentiment Analyzer from NLTK.
+
 5️⃣ Calculate the compound sentiment score for each tweet.
+
 6️⃣ Classify tweets based on compound score:
 
 Positive → compound ≥ 0.05
@@ -48,6 +53,7 @@ Negative → compound ≤ -0.05
 Neutral → between -0.05 and 0.05
 
 7️⃣ Display sample predictions.
+
 8️⃣ Provide a live user input sentiment prediction feature.
 
 ▶️ How to Run the Project
